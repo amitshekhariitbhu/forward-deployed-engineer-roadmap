@@ -368,6 +368,7 @@ In this step, we will see everything come together in one of the most requested 
 - [How do you evaluate a voice AI agent?](https://outcomeschool.com/blog/voice-agent-evaluation)
 - [How do simulated callers test a voice agent automatically?](https://outcomeschool.com/blog/simulated-caller-testing)
 - [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
+- [How do you debug a bad voice agent call with traces and recordings?](https://outcomeschool.com/blog/debugging-voice-agent-calls)
 
 ### Step 14: Prepare for Forward Deployed Engineer Interviews
 
