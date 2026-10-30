@@ -325,6 +325,7 @@ Learn AI System Design step by step: [AI System Design](https://github.com/amits
 - [How does an LPU work?](https://outcomeschool.com/blog/how-does-an-lpu-work)
 - [How does an NPU work?](https://outcomeschool.com/blog/neural-processing-unit-npu)
 - [Cloud vs On-device Model Deployment](https://outcomeschool.com/blog/cloud-vs-on-device-model-deployment)
+- [How does shadow deployment work?](https://outcomeschool.com/blog/shadow-deployment)
 
 ### Step 13: Customer Use Case: Real-Time Voice AI Agent
 
