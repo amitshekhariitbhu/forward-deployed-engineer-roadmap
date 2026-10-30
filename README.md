@@ -236,6 +236,7 @@ In this step, we will learn how an LLM goes from answering questions to actually
 - [What are Multi-Agent Systems?](https://outcomeschool.com/blog/multi-agent-systems)
 - [What are AI SubAgents?](https://outcomeschool.com/blog/ai-subagents)
 - [How AI Agents Communicate](https://outcomeschool.com/blog/how-ai-agents-communicate)
+- [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a)
 - [What is AI Orchestration?](https://outcomeschool.com/blog/ai-orchestration)
 - [How do Computer-Use Agents work?](https://outcomeschool.com/blog/how-do-computer-use-agents-work)
 - [How do Browser Agents work?](https://outcomeschool.com/blog/how-do-browser-agents-work)
