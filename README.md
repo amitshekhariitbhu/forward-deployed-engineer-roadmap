@@ -178,6 +178,7 @@ In this step, we will learn the fastest and cheapest way to improve results for 
 - [How does the System Prompt work?](https://outcomeschool.com/blog/system-prompt)
 - [How does In-Context Learning work?](https://outcomeschool.com/blog/in-context-learning)
 - [How does Chain-of-Thought (CoT) Prompting work?](https://outcomeschool.com/blog/how-does-chain-of-thought-prompting-work)
+- [How does Self-Consistency Prompting work?](https://outcomeschool.com/blog/self-consistency-prompting)
 - [How does Prompt Chaining work?](https://outcomeschool.com/blog/how-does-prompt-chaining-work)
 - [How does Tree of Thoughts work?](https://outcomeschool.com/blog/how-does-tree-of-thoughts-work)
 - [What is Context Engineering?](https://outcomeschool.com/blog/context-engineering)
