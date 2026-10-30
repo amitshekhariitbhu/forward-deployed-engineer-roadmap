@@ -261,6 +261,7 @@ In this step, we will learn how to measure whether our system is actually doing 
 - [What is LLM as a Judge?](https://outcomeschool.com/blog/llm-as-a-judge)
 - [How to Evaluate AI Agents? Metrics, Methods, and Best Practices](https://outcomeschool.com/blog/ai-agent-evaluation)
 - [What is AI Agent Observability? Traces, Spans, and Metrics Explained](https://outcomeschool.com/blog/ai-agent-observability)
+- [How do data drift and concept drift differ?](https://outcomeschool.com/blog/data-drift-vs-concept-drift)
 
 ### Step 9: AI Safety, Security, and Trust
 
