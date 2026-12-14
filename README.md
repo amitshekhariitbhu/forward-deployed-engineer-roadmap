@@ -168,6 +168,7 @@ In this step, we will learn that there is no single best model. The right choice
 - [What is Test-Time Compute? How LLMs Think Longer to Get Better Answers](https://outcomeschool.com/blog/test-time-compute)
 - [What is Mixture of Experts (MoE)?](https://outcomeschool.com/blog/mixture-of-experts)
 - [What is Multimodal AI?](https://outcomeschool.com/blog/multimodal-ai)
+- [How does CLIP work? Connecting Images and Text](https://outcomeschool.com/blog/contrastive-language-image-pretraining-clip)
 - [How does a Vision-Language Model (VLM) work?](https://outcomeschool.com/blog/vision-language-model-vlm)
 - [What is LLM Routing? How to Send Each Query to the Right LLM](https://outcomeschool.com/blog/llm-routing)
 
