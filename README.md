@@ -165,6 +165,7 @@ In this step, we will learn that there is no single best model. The right choice
 
 - [What are Small Language Models (SLMs)?](https://outcomeschool.com/blog/small-language-models-slms)
 - [What are Large Reasoning Models (LRMs)?](https://outcomeschool.com/blog/large-reasoning-models)
+- [What is Test-Time Compute? How LLMs Think Longer to Get Better Answers](https://outcomeschool.com/blog/test-time-compute)
 - [What is Mixture of Experts (MoE)?](https://outcomeschool.com/blog/mixture-of-experts)
 - [What is Multimodal AI?](https://outcomeschool.com/blog/multimodal-ai)
 - [How does a Vision-Language Model (VLM) work?](https://outcomeschool.com/blog/vision-language-model-vlm)
