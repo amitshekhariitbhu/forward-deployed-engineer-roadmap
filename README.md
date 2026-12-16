@@ -184,6 +184,7 @@ In this step, we will learn the fastest and cheapest way to improve results for 
 - [How does Prompt Chaining work?](https://outcomeschool.com/blog/how-does-prompt-chaining-work)
 - [How does Tree of Thoughts work?](https://outcomeschool.com/blog/how-does-tree-of-thoughts-work)
 - [What is Context Engineering?](https://outcomeschool.com/blog/context-engineering)
+- [Prompt Engineering vs Context Engineering](https://outcomeschool.com/blog/prompt-engineering-vs-context-engineering)
 - [How does Context Compaction work?](https://outcomeschool.com/blog/how-does-context-compaction-work)
 - [How does Prompt Caching work?](https://outcomeschool.com/blog/how-does-prompt-caching-work)
 
