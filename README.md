@@ -164,6 +164,7 @@ In this step, we will learn how an LLM works from the inside, how it generates t
 
 In this step, we will learn that there is no single best model. The right choice depends on the customer's task, budget, latency needs, and where their data is allowed to go. We will learn the types of models and how to pick between them.
 
+- [Open-Source LLM vs Closed LLM](https://outcomeschool.com/blog/open-source-llm-vs-closed-llm)
 - [What are Small Language Models (SLMs)?](https://outcomeschool.com/blog/small-language-models-slms)
 - [What are Large Reasoning Models (LRMs)?](https://outcomeschool.com/blog/large-reasoning-models)
 - [What is Test-Time Compute? How LLMs Think Longer to Get Better Answers](https://outcomeschool.com/blog/test-time-compute)
