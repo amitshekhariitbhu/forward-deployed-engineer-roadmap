@@ -218,6 +218,7 @@ If you want a quick introduction to RAG before starting, watch: [AI Engineering 
 - [How do Image Embeddings work?](https://outcomeschool.com/blog/how-do-image-embeddings-work)
 - [How does an Embedding Cache work?](https://outcomeschool.com/blog/how-does-an-embedding-cache-work)
 - [How does Semantic Caching work?](https://outcomeschool.com/blog/how-does-semantic-caching-work)
+- [RAG vs CAG](https://outcomeschool.com/blog/rag-vs-cag)
 - [What is Agentic RAG?](https://outcomeschool.com/blog/agentic-rag)
 - [Agentic RAG Explained](https://www.youtube.com/watch?v=6nSegpuWJVw) (Video)
 - [What is GraphRAG? How Knowledge Graphs Improve RAG](https://outcomeschool.com/blog/graphrag)
